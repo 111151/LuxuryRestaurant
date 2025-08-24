@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Luxury Restaurant</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: linear-gradient(90deg, #1a1a1a, #111);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    }
+
+    .navbar .logo span {
+      color: #e8b923;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar ul li a.active,
+    .navbar ul li a:hover {
+      color: #111;
+      background: #e8b923;
+    }
+
+    .hero {
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero h1 {
+      position: relative;
+      font-size: 50px;
+      z-index: 1;
+      text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+    }
+
+    .hero span {
+      color: #e8b923;
+    }
+
+    .about-section {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      padding: 100px 50px;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .about-section.reverse {
+      flex-direction: row-reverse;
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .about-text h2 {
+      font-size: 40px;
+      color: #e8b923;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .about-text h2::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #e8b923;
+      margin-top: 10px;
+      border-radius: 2px;
+    }
+
+    .about-text p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    .about-img {
+      flex: 1;
+      min-width: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .about-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .about-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: linear-gradient(90deg, #111, #1a1a1a);
+      color: #fff;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .about-section {
+        flex-direction: column;
+        padding: 60px 20px;
+      }
+
+      .about-section.reverse {
+        flex-direction: column;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .about-text h2 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">Luxury<span>Restaurant</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" data-aos="fade-up">
+    <h1>About <span>Us</span></h1>
+  </section>
+
+  <!-- About Sections -->
+  <section class="about-section" data-aos="fade-right">
+    <div class="about-text">
+      <h2>Our Story</h2>
+      <p>Luxury Restaurant started as a dream to redefine fine dining. Our chefs combine creativity, skill, and passion to deliver unforgettable culinary experiences in an elegant atmosphere.</p>
+    </div>
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Our Story">
+    </div>
+  </section>
+
+  <section class="about-section reverse" data-aos="fade-left">
+    <div class="about-text">
+      <h2>Our Vision</h2>
+      <p>We aim to set the standard for luxury dining, offering impeccable service, exquisite flavors, and a welcoming ambiance. Innovation and sustainability guide our every decision.</p>
+    </div>
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80" alt="Our Vision">
+    </div>
+  </section>
+
+  <section class="about-section" data-aos="fade-right">
+    <div class="about-text">
+      <h2>Our Team</h2>
+      <p>Our team of expert chefs, sommeliers, and hospitality professionals are committed to providing you with an unforgettable dining experience where every detail matters.</p>
+    </div>
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Our Team">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p></p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      once: true
+    });
+  </script>
+
+</body>
+</html>

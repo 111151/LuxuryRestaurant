@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Luxury Restaurant</title>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: linear-gradient(90deg, #1a1a1a, #111);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    }
+
+    .navbar .logo span {
+      color: #e8b923;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar ul li a.active,
+    .navbar ul li a:hover {
+      color: #111;
+      background: #e8b923;
+    }
+
+    .hero {
+      height: 50vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      position: relative;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero h1 {
+      position: relative;
+      font-size: 50px;
+      z-index: 1;
+      text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+    }
+
+    .hero span {
+      color: #e8b923;
+    }
+
+    .contact-section {
+      padding: 80px 50px;
+      display: flex;
+      justify-content: space-between;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .contact-info, .contact-form {
+      flex: 1;
+      min-width: 300px;
+      background: #1a1a1a;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .contact-info:hover, .contact-form:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+    }
+
+    .contact-info h2, .contact-form h2 {
+      font-size: 32px;
+      color: #e8b923;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .contact-info h2::after, .contact-form h2::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #e8b923;
+      margin-top: 10px;
+      border-radius: 2px;
+    }
+
+    .contact-info p {
+      font-size: 18px;
+      line-height: 1.7;
+      color: #ccc;
+      margin-bottom: 15px;
+    }
+
+    .contact-form form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-form input, .contact-form textarea {
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      background: #111;
+      color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form input:focus, .contact-form textarea:focus {
+      background: #222;
+      box-shadow: 0 0 10px #e8b923;
+    }
+
+    .contact-form button {
+      padding: 15px;
+      border-radius: 10px;
+      border: none;
+      background: #e8b923;
+      color: #111;
+      font-size: 18px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #fff;
+      color: #e8b923;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: linear-gradient(90deg, #111, #1a1a1a);
+      color: #fff;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .contact-section {
+        flex-direction: column;
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .contact-info h2, .contact-form h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Luxury<span>Restaurant</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" data-aos="fade-up">
+    <h1>Contact <span>Us</span></h1>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <!-- Info -->
+    <div class="contact-info" data-aos="fade-right">
+      <h2>Get in Touch</h2>
+      <p>📍 Rruga Ndre Mjeda, Tirane, TR</p>
+      <p>📞 +335 69 38 93 954</p>
+      <p>✉️ davinezaj@gmail.com</p>
+      <p>🕒 Mon - Sun: 11:00 AM - 11:00 PM</p>
+    </div>
+
+    <!-- Form -->
+    <div class="contact-form" data-aos="fade-left">
+      <h2>Send Us a Message</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p></p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
